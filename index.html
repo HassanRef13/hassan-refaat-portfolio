@@ -339,6 +339,32 @@ dialog button{position:fixed;top:14px;right:14px;font:600 15px var(--body);backg
 @keyframes livepulse{70%{box-shadow:0 0 0 8px rgba(31,122,63,0)}100%{box-shadow:0 0 0 0 rgba(31,122,63,0)}}
 @media (prefers-reduced-motion:reduce){.live .dot{animation:none}}
 .card .url{display:inline-block;margin-top:10px;font:600 13px/1.3 var(--body);color:var(--c);border-bottom:1px solid currentColor}
+
+#eyes{scroll-margin-top:28px}
+#eyes .split{grid-template-columns:minmax(180px,29%) 1fr;align-items:center}
+#eyes .poster{position:relative;width:100%;max-width:340px;justify-self:center}
+#eyes .poster img{display:block;width:100%;height:auto}#eyes .poster span{position:absolute;top:4%;left:0;padding:5px 14px;background:#f2c572;color:#140f09;letter-spacing:.15em;font:800 18px var(--display)}
+#eyes h4{font:700 26px var(--display);letter-spacing:.03em;text-transform:uppercase;margin:32px 0 12px}
+#eyes .palette{display:flex;margin:12px 0 8px}
+#eyes .palette i{flex:1;height:38px}
+#eyes .palette i:hover{flex:1.5}
+#eyes .strip{margin-top:12px}
+#eyes .cast{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+#eyes .cast img{display:block;width:100%;height:auto}
+#eyes .cast button{display:block;width:100%}
+#eyes .cast figure{margin:0;min-width:0}
+#eyes .cast summary{cursor:pointer}
+#eyes .pair{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:4px}
+#eyes .pair button:only-child{grid-column:1/-1}
+#eyes .pair img{aspect-ratio:16/9;object-fit:cover}
+#eyes .cast figcaption{margin:10px 0 0;font-size:15px}
+#eyes .cast b{color:var(--gold)}
+#eyes .actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:22px 0 0}
+#eyes .actions a{margin:0}
+#eyes .actions a:first-child{background:var(--gold);color:#100d09}
+#eyes .actions a:hover{background:var(--parchment);color:black}
+#eyes-player{width:100%;display:block;aspect-ratio:16/9;background:black;margin-top:28px;scroll-margin-top:20px}
+@media(max-width:700px){#eyes .cast{grid-template-columns:1fr}#eyes .poster{max-width:260px}#eyes .track{gap:10px;padding:12px}#eyes .track .time{font-size:12px}}
 </style>
 </head>
 <body>
@@ -375,11 +401,11 @@ dialog button{position:fixed;top:14px;right:14px;font:600 15px var(--body);backg
   </div>
 
   <nav class="corridor" aria-label="Bodies of work">
-    <a class="door" href="#films" style="--i:0;--c:var(--gold)"><span class="frame"><span class="inside">5</span><span class="anim"><i></i><i></i><i></i><i></i></span><span class="count"><b>5</b><small>films</small></span><span class="leaf"><span class="knob"></span></span></span><span class="spill"></span><span class="label">Films<small>shorts and pre-production</small></span></a>
+    <a class="door" href="#films" style="--i:0;--c:var(--gold)"><span class="frame"><span class="inside">5</span><span class="anim"><i></i><i></i><i></i><i></i></span><span class="count"><b>5</b><small>films</small></span><span class="leaf"><span class="knob"></span></span></span><span class="spill"></span><span class="label">Films<small>animated shorts</small></span></a>
     <a class="door" href="#ads" style="--i:1;--c:var(--ember)"><span class="frame"><span class="inside">6</span><span class="anim"><i></i><i></i><i></i><i></i></span><span class="count"><b>6</b><small>projects</small></span><span class="leaf"><span class="knob"></span></span></span><span class="spill"></span><span class="label">Experiments<small>ads and motion tests</small></span></a>
     <a class="door" href="#apps" style="--i:2;--c:var(--moss)"><span class="frame"><span class="inside">6</span><span class="anim"><i></i><i></i><i></i><i></i></span><span class="count"><b>6</b><small>apps</small></span><span class="leaf"><span class="knob"></span></span></span><span class="spill"></span><span class="label">Apps and tools<small>designed and built</small></span></a>
     <a class="door" href="#design" style="--i:3;--c:var(--sky)"><span class="frame"><span class="inside">3</span><span class="anim"><i></i><i></i><i></i><i></i></span><span class="count"><b>3</b><small>projects</small></span><span class="leaf"><span class="knob"></span></span></span><span class="spill"></span><span class="label">Design<small>UX and identity</small></span></a>
-    <a class="door" href="#music" style="--i:4;--c:var(--rose)"><span class="frame"><span class="inside">5</span><span class="anim"><i></i><i></i><i></i><i></i></span><span class="count"><b>5</b><small>tracks</small></span><span class="leaf"><span class="knob"></span></span></span><span class="spill"></span><span class="label">Music<small>scores and themes</small></span></a>
+    <a class="door" href="#music" style="--i:4;--c:var(--rose)"><span class="frame"><span class="inside">6</span><span class="anim"><i></i><i></i><i></i><i></i></span><span class="count"><b>6</b><small>tracks</small></span><span class="leaf"><span class="knob"></span></span></span><span class="spill"></span><span class="label">Music<small>scores and themes</small></span></a>
     <a class="door" href="#about" style="--i:5;--c:var(--parchment)"><span class="frame"><span class="inside">i</span><span class="anim"><i></i><i></i><i></i><i></i></span><span class="count"><b>Hi</b><small>about me</small></span><span class="leaf"><span class="knob"></span></span></span><span class="spill"></span><span class="label">About<small>background and contact</small></span></a>
   </nav>
   <div class="floor"></div>
@@ -389,7 +415,7 @@ dialog button{position:fixed;top:14px;right:14px;font:600 15px var(--body);backg
 <section id="reel" class="reel" style="--c:var(--gold)">
   <div class="wrap">
     <div class="reel-frame">
-      <video id="reelVideo" src="media/showreel.mp4" poster="media/showreel-poster.jpg" playsinline preload="none" controls aria-label="Showreel, 70 seconds"></video>
+      <video id="reelVideo" poster="media/showreel-poster.jpg" playsinline preload="none" controls aria-label="Showreel, 70 seconds"></video>
       <button class="reel-play" id="reelPlay" type="button"><span class="ring"><svg viewBox="0 0 20 20"><path d="M6 3l11 7-11 7z"/></svg></span><span>Play the showreel<small>70 seconds, sound on</small></span></button>
     </div>
   </div>
@@ -398,9 +424,35 @@ dialog button{position:fixed;top:14px;right:14px;font:600 15px var(--body);backg
 <!-- ================= FILMS ================= -->
 <section id="films" style="--c:var(--gold)">
   <div class="wrap">
-    <div class="sec-head"><h2>Films</h2><p>Three finished shorts, one in character development and one in production. Story, direction and every frame by me, generated with AI tools.</p></div>
+    <div class="sec-head"><h2>Films</h2><p>Five short films. I write and direct the stories, design the characters and build each scene with generative tools.</p></div>
 
-    <article class="project">
+    
+<article class="project" id="eyes">
+<div class="project-head"><h3>In the Eyes of Others</h3><span class="ar" lang="ar" dir="rtl">في عيون الآخرين</span><span class="kind">Animated short, 2026</span></div>
+<div class="split">
+<button class="poster cell"><img src="media/eyes-poster.webp" width="1024" height="1536" alt="In the Eyes of Others · Adam and Montaser above a corridor leading to the gallery"><span>NEW</span></button>
+<div><p>At work, Adam draws in the margins of his paperwork. His colleague Montaser spots a sketch and tells him about the piano he left behind. When Adam finds an empty shop, he starts planning a gallery with room for a piano.</p>
+<dl class="facts"><dt>Film by</dt><dd>Hassan Refaat</dd><dt>Role</dt><dd>Writing, direction, AI artwork, voice direction and editing</dd><dt>Language</dt><dd>Egyptian Arabic · Arabic and English subtitles</dd><dt>Master</dt><dd>4:56 · 1920 × 1080 · 24 fps · Stereo</dd></dl>
+<div class="actions"><a class="btn" href="#eyes-player">Watch film</a><a class="btn" href="https://drive.google.com/file/d/1x_IUafp5DfApMnfs6mMNDc9j_f-fZoz1/view?usp=sharing" target="_blank" rel="noopener">Full HD on Drive</a></div>
+</div></div>
+<div class="reel-frame" style="margin-top:28px"><video style="margin:0" id="eyes-player" controls playsinline preload="none" poster="media/eyes-63.jpg" aria-label="In the Eyes of Others, full film"></video><button class="reel-play" id="filmPlay" type="button"><span class="ring"><svg viewBox="0 0 20 20"><path d="M6 3l11 7-11 7z"/></svg></span><span>Play the film<small>4:56, sound on</small></span></button></div>
+<h4>Film frames</h4>
+<div class="strip" tabindex="0" aria-label="Frames from In the Eyes of Others"><div class="strip-inner"><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-9.jpg" alt="Adam at the bathroom mirror"></button><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-21.jpg" alt="Adam walking against the crowd"></button><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-63.jpg" alt="Montaser leans over Adam’s desk"></button><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-87.jpg" alt="The piano recital"></button><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-129.jpg" alt="Adam sketching by the Nile at sunset"></button><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-147.jpg" alt="A crowd gathers around the drawing"></button><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-169.jpg" alt="Adam drawing by lamplight"></button><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-201.jpg" alt="The empty shop in the rain"></button><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-225.jpg" alt="Montaser reading Adam’s letter"></button><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-231.jpg" alt="Adam hangs his painting of the bird"></button><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-233.jpg" alt="Arms open above the Nile"></button><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-255.jpg" alt="Montaser outside the gallery"></button><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-261.jpg" alt="Adam uncovering the grand piano"></button><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-267.jpg" alt="Montaser playing for the gallery guests"></button></div></div>
+<p class="cap">Select a frame to enlarge it.</p>
+<h4>Voice and score</h4><ol class="tracks"><li class="track" data-src="media/eyes-letter.mp3" data-dur="25" data-peaks='[0.249, 0.5, 0.609, 0.278, 0.168, 0.003, 0.003, 0.447, 0.721, 0.529, 0.601, 0.425, 0.239, 0.107, 0.195, 0.029, 0.002, 0.002, 0.172, 0.756, 0.108, 0.197, 0.546, 0.608, 0.16, 0.122, 0.003, 0.002, 0.016, 0.509, 0.198, 0.2, 0.002, 0.002, 0.02, 0.52, 0.742, 0.431, 0.386, 0.085, 0.003, 0.004, 0.627, 0.398, 0.401, 0.29, 0.443, 0.371, 0.014, 0.014, 0.57, 0.37, 0.116, 0.002, 0.002, 0.033, 0.727, 0.73, 0.79, 0.509, 0.49, 0.336, 0.255, 0.326, 0.253, 0.064, 0.002, 0.248, 0.467, 0.18, 0.065, 0.004, 0.001, 0.358, 0.705, 0.326, 0.33, 0.012, 0.002, 0.005, 0.551, 0.832, 0.691, 0.281, 0.167, 0.002, 0.001, 0.339, 1.0, 0.619, 0.084, 0.277, 0.262, 0.169, 0.137, 0.003]'>
+ <button class="play" aria-label="Play Adam’s letter to Montaser"><svg viewBox="0 0 20 20"><path d="M5 3l12 7-12 7z"/></svg></button>
+ <div class="tmeta"><b>Adam’s letter to Montaser</b><span>AI voice performance · Egyptian Arabic</span></div>
+ <canvas class="wave" role="slider" tabindex="0" aria-label="Seek in Adam’s letter to Montaser" aria-valuemin="0" aria-valuemax="25" aria-valuenow="0"></canvas>
+ <span class="time">0:25</span></li><li class="track" data-src="media/eyes-score.mp3" data-dur="140" data-peaks='[0.664, 0.828, 0.677, 0.68, 0.741, 0.568, 0.611, 0.857, 0.866, 0.613, 0.585, 0.556, 1.0, 0.664, 0.883, 0.498, 0.654, 0.876, 0.661, 0.825, 0.595, 0.552, 0.544, 0.509, 0.652, 0.685, 0.62, 0.763, 0.539, 0.696, 0.687, 0.477, 0.667, 0.582, 0.83, 0.745, 0.674, 0.48, 0.645, 0.556, 0.422, 0.493, 0.621, 0.307, 0.533, 0.471, 0.57, 0.521, 0.523, 0.579, 0.5, 0.731, 0.644, 0.778, 0.783, 0.656, 0.735, 0.574, 0.709, 0.44, 0.73, 0.769, 0.796, 0.75, 0.71, 0.682, 0.488, 0.426, 0.351, 0.484, 0.344, 0.375, 0.389, 0.392, 0.358, 0.274, 0.315, 0.333, 0.504, 0.498, 0.312, 0.418, 0.467, 0.545, 0.439, 0.482, 0.359, 0.276, 0.224, 0.233, 0.174, 0.141, 0.222, 0.111, 0.084, 0.018]'>
+ <button class="play" aria-label="Play Unresolved Minor"><svg viewBox="0 0 20 20"><path d="M5 3l12 7-12 7z"/></svg></button>
+ <div class="tmeta"><b>Unresolved Minor</b><span>In the Eyes of Others · Film score · Suno</span></div>
+ <canvas class="wave" role="slider" tabindex="0" aria-label="Seek in Unresolved Minor" aria-valuemin="0" aria-valuemax="140" aria-valuenow="0"></canvas>
+ <span class="time">2:20</span></li></ol>
+<h4>Color palette</h4><div class="palette" aria-label="Colours sampled from the film"><i style="background:#05141c" title="#05141C"></i><i style="background:#0f2a3c" title="#0F2A3C"></i><i style="background:#103636" title="#103636"></i><i style="background:#2d4b46" title="#2D4B46"></i><i style="background:#61597b" title="#61597B"></i><i style="background:#9d6974" title="#9D6974"></i><i style="background:#c5806b" title="#C5806B"></i><i style="background:#bd8455" title="#BD8455"></i><i style="background:#e3a870" title="#E3A870"></i></div>
+<p class="cap">The office stays in deep teal. Violet and rose enter at the Nile, then amber light fills the gallery as Montaser returns to the piano.</p>
+<h4>From model sheet to screen</h4><div class="cast"><figure><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-sheet-15.jpg" alt="Adam · character model sheet"></button><div class="pair"><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-21.jpg" alt="Adam walking against the crowd"></button></div><figcaption><b>Adam</b> · The shoulder bag and grey shirt carry through from the turnaround to the morning commute.</figcaption></figure><figure><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-sheet-12.jpg" alt="Montaser · character model sheet"></button><div class="pair"><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-63.jpg" alt="Montaser leans over Adam’s desk"></button></div><figcaption><b>Montaser</b> · The office scene keeps the open collar and the forward lean from his character sheet.</figcaption></figure><figure><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-sheet-11.jpg" alt="Young Montaser and his father · character model sheet"></button><div class="pair"><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-93.jpg" alt="Montaser’s father in the audience"></button><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-94.jpg" alt="Young Montaser looks up from the piano"></button></div><figcaption><b>Young Montaser and his father</b> · In the flashback, a cut from his father in the audience to Montaser at the keys interrupts the recital.</figcaption></figure><figure><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-sheet-10.jpg" alt="The manager · character model sheet"></button><div class="pair"><button class="cell"><img loading="lazy" decoding="async" src="media/eyes-171.jpg" alt="The manager loading Adam’s desk with files"></button></div><figcaption><b>The manager</b> · The loose tie and grey jacket frame his silhouette as he drops another stack of files on Adam’s desk.</figcaption></figure></div>
+</article>
+<article class="project">
       <div class="project-head"><h3>Emergence</h3><span class="ar" lang="ar">انبثاق</span><span class="kind">Short film, 2025</span></div>
       <div class="split">
         <div class="poster"><img src="media/em-poster.jpg" alt="Emergence poster: the Arabic and English title in gold over a dark corridor, with the line Directed by Hassan Refaat" width="967" height="492"></div>
@@ -523,65 +575,7 @@ dialog button{position:fixed;top:14px;right:14px;font:600 15px var(--body);backg
       <p class="cap">Malik and El-Sefr: a reference portrait for each, then the same face carried into lit, staged scenes. Stills made with ChatGPT image generation.</p>
     </article>
 
-    <article class="project">
-      <div class="project-head"><h3>The Eye of Others</h3><span class="kind">Short film in production</span></div>
-      <p style="margin-bottom:22px">An illustrator stuck in a routine far from art keeps telling himself he will start tomorrow. A woman who sees what he cannot see in himself helps him break the fear, and he opens a gallery named after her way of looking.</p>
-      <div class="tabs" role="tablist" aria-label="The Eye of Others material">
-        <button class="tab" role="tab" aria-selected="true" aria-controls="p-film" id="t-film">Film frames</button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="p-frames" id="t-frames">Early look tests</button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="p-sheets" id="t-sheets">Model sheets</button>
-        <button class="tab" role="tab" aria-selected="false" aria-controls="p-scenes" id="t-scenes">Scene breakdown</button>
-      </div>
-      <div class="panel" id="p-film" role="tabpanel" aria-labelledby="t-film">
-        <div class="shots">
-          <video src="media/eye-clip-morning.mp4" poster="media/eye-clip-morning.jpg" muted loop playsinline preload="none" aria-label="Morning: he sits on his bed, looks out of the window, then a cold cup of coffee on his desk"></video>
-          <video src="media/eye-clip-office.mp4" poster="media/eye-clip-office.jpg" muted loop playsinline preload="none" aria-label="Seen from above, he sketches at his office desk surrounded by his drawings"></video>
-        </div>
-        <div class="strip" tabindex="0" aria-label="Frames from The Eye of Others"><div class="strip-inner">
-        <button class="cell"><img src="media/eye-f01.jpg" alt="He leaves the office through a heavy door, evening light behind him" loading="lazy" decoding="async"></button>
-        <button class="cell"><img src="media/eye-f02.jpg" alt="At his cubicle, staring past the screen while colleagues walk by" loading="lazy" decoding="async"></button>
-        <button class="cell"><img src="media/eye-f03.jpg" alt="Walking toward camera down a rainy old Cairo street lined with minarets" loading="lazy" decoding="async"></button>
-        <button class="cell"><img src="media/eye-f04.jpg" alt="Walking away from camera through the same rainy street" loading="lazy" decoding="async"></button>
-        <button class="cell"><img src="media/eye-f05.jpg" alt="Seen from above: the only figure without an umbrella in a crowded lane" loading="lazy" decoding="async"></button>
-        <button class="cell"><img src="media/eye-f06.jpg" alt="Walking between strangers in the rain" loading="lazy" decoding="async"></button>
-        <button class="cell"><img src="media/eye-f07.jpg" alt="Over his shoulder: wet cobblestones and passing feet" loading="lazy" decoding="async"></button>
-        <button class="cell"><img src="media/eye-f08.jpg" alt="Close-up of his hand, rain dripping from his fingers" loading="lazy" decoding="async"></button>
-        <button class="cell"><img src="media/eye-f09.jpg" alt="Night in his room: drawing at a lamp-lit desk, sketches pinned to the walls" loading="lazy" decoding="async"></button>
-        <button class="cell"><img src="media/eye-f10.jpg" alt="Close-up of a pencil sketching under the lamp" loading="lazy" decoding="async"></button>
-        <button class="cell"><img src="media/eye-f11.jpg" alt="He studies his drawing, unsure of it" loading="lazy" decoding="async"></button>
-        <button class="cell"><img src="media/eye-f12.jpg" alt="Extreme close-up: his eyes above the sheet of paper" loading="lazy" decoding="async"></button>
-        </div></div>
-        <p class="cap">The final look: hand-drawn texture, cold blue routine against warm lamp light whenever he draws.</p>
-      </div>
-      <div class="panel" id="p-frames" role="tabpanel" aria-labelledby="t-frames" hidden>
-        <div class="stills" style="grid-auto-rows:minmax(150px,auto)">
-          <button class="cell"><img src="media/eye-frame-01-desk.jpg" alt="Top-down view of the illustrator drawing a portrait at a cluttered desk" loading="lazy" decoding="async"></button>
-          <button class="cell"><img src="media/eye-frame-02-bedroom.jpg" alt="The illustrator sitting on the edge of his bed in grey morning light" loading="lazy" decoding="async"></button>
-          <button class="cell"><img src="media/eye-frame-03-street.jpg" alt="The illustrator walking down a street among silhouetted passers-by" loading="lazy" decoding="async"></button>
-        </div>
-        <p class="cap">The first look tests, before the film moved to an illustrated style.</p>
-      </div>
-      <div class="panel" id="p-sheets" role="tabpanel" aria-labelledby="t-sheets" hidden>
-        <div class="split even">
-          <button class="cell"><img src="media/eye-modelsheet-hero.jpg" alt="Model sheet for the hero: four turnaround views and four facial expressions" loading="lazy" decoding="async"></button>
-          <button class="cell"><img src="media/eye-modelsheet-heroine.jpg" alt="Model sheet for the heroine: four turnaround views and six labelled expressions" loading="lazy" decoding="async"></button>
-        </div>
-        <p class="cap">Turnarounds and expression sets lock each character before any scene is generated.</p>
-      </div>
-      <div class="panel" id="p-scenes" role="tabpanel" aria-labelledby="t-scenes" hidden>
-        <ol class="scenes">
-          <li>Wide shot of his room. The alarm, the same clothes, the same coffee, the same road. Clock hands.</li>
-          <li>Locked-off camera at his office desk. Same emails, same faces. His own drawings pinned around him.</li>
-          <li>At home, wide angle. He draws, then shuts the page in a drawer.</li>
-          <li>A café. Lost in thought, he sketches her on a napkin. He spills her coffee, hands her the napkin, and she finds her own face on it.</li>
-          <li>He wakes up different. Someone has seen what he makes. He goes to work with energy.</li>
-          <li>That evening he brings her another drawing. She is even more taken.</li>
-          <li>Montage: outings, a friendship forming.</li>
-          <li>He draws more and more. The next day he hands in his resignation.</li>
-          <li>He opens a gallery. The sign reads The Eye of Others.</li>
-        </ol>
-      </div>
-    </article>
+    
 
     <p class="muted" style="font-size:15px">Also: character concepts, environments and scene composition for an animated series that is still confidential.</p>
   </div>
@@ -803,8 +797,12 @@ dialog button{position:fixed;top:14px;right:14px;font:600 15px var(--body);backg
   <div class="wrap">
     <div class="sec-head"><h2>Music</h2><p>Scores and themes I composed for my films and concepts. Select a track to play it, or the waveform to jump.</p></div>
     <div class="music">
-      <figure class="cover"><img src="media/abdelkader-poster.jpg" alt="Poster for Abd el-Qader, directed by Hassan Refaat: a robed rider in a desert battlefield" loading="lazy" decoding="async"></figure>
-      <ol class="tracks">
+      <figure class="cover"><img src="media/eyes-poster.webp" alt="In the Eyes of Others, a film by Hassan Refaat"></figure>
+      <ol class="tracks"><li class="track" data-src="media/eyes-score.mp3" data-dur="140" data-peaks='[0.664, 0.828, 0.677, 0.68, 0.741, 0.568, 0.611, 0.857, 0.866, 0.613, 0.585, 0.556, 1.0, 0.664, 0.883, 0.498, 0.654, 0.876, 0.661, 0.825, 0.595, 0.552, 0.544, 0.509, 0.652, 0.685, 0.62, 0.763, 0.539, 0.696, 0.687, 0.477, 0.667, 0.582, 0.83, 0.745, 0.674, 0.48, 0.645, 0.556, 0.422, 0.493, 0.621, 0.307, 0.533, 0.471, 0.57, 0.521, 0.523, 0.579, 0.5, 0.731, 0.644, 0.778, 0.783, 0.656, 0.735, 0.574, 0.709, 0.44, 0.73, 0.769, 0.796, 0.75, 0.71, 0.682, 0.488, 0.426, 0.351, 0.484, 0.344, 0.375, 0.389, 0.392, 0.358, 0.274, 0.315, 0.333, 0.504, 0.498, 0.312, 0.418, 0.467, 0.545, 0.439, 0.482, 0.359, 0.276, 0.224, 0.233, 0.174, 0.141, 0.222, 0.111, 0.084, 0.018]'>
+ <button class="play" aria-label="Play Unresolved Minor"><svg viewBox="0 0 20 20"><path d="M5 3l12 7-12 7z"/></svg></button>
+ <div class="tmeta"><b>Unresolved Minor</b><span>In the Eyes of Others · Film score · Suno</span></div>
+ <canvas class="wave" role="slider" tabindex="0" aria-label="Seek in Unresolved Minor" aria-valuemin="0" aria-valuemax="140" aria-valuenow="0"></canvas>
+ <span class="time">2:20</span></li>
         <li class="track" data-src="media/music-beginning-of-the-shadow.mp3" data-dur="171" data-peaks='[0.08, 0.25, 0.42, 0.59, 0.48, 0.68, 0.65, 0.71, 0.71, 0.81, 0.91, 0.99, 0.89, 0.92, 1.0, 0.91, 0.95, 0.93, 0.9, 0.87, 0.88, 0.9, 0.88, 0.93, 0.93, 0.93, 0.9, 0.91, 0.96, 0.95, 0.89, 0.83, 0.5, 0.48, 0.47, 0.56, 0.5, 0.58, 0.65, 0.65, 0.72, 0.95, 0.94, 0.91, 0.96, 0.93, 0.93, 0.9, 0.94, 0.89, 0.97, 0.94, 0.95, 0.96, 0.87, 0.94, 0.93, 0.94, 0.94, 0.89, 0.92, 0.83, 0.73, 0.62, 0.81, 0.68, 0.51, 0.74, 0.81, 0.79, 0.73, 0.59, 0.89, 0.9, 0.9, 0.94, 0.96, 0.95, 0.91, 0.94, 0.86, 0.87, 0.88, 0.19, 0.29, 0.46, 0.48, 0.27, 0.03, 0.0]'>
           <button class="play" aria-label="Play Beginning of the Shadow"><svg viewBox="0 0 20 20"><path d="M5 3l12 7-12 7z"/></svg></button>
           <div class="tmeta"><b>Beginning of the Shadow</b><span>The Shadow, opening</span></div>
@@ -939,7 +937,7 @@ dialog button{position:fixed;top:14px;right:14px;font:600 15px var(--body);backg
     cv.setAttribute('aria-valuenow',row===current?Math.round(song.currentTime):0);
     row.querySelector('.time').textContent=(row===current&&song.currentTime>0)?fmt(song.currentTime)+' / '+fmt(dur):fmt(dur);
   }
-  function setIcon(row,playing){row.querySelector('.play path').setAttribute('d',playing?PAUSE:PLAY);row.classList.toggle('on',playing||row===current);}
+  function setIcon(row,playing){row.querySelector('.play path').setAttribute('d',playing?PAUSE:PLAY);row.querySelector('.play').setAttribute('aria-label',(playing?'Pause ':'Play ')+row.querySelector('b').textContent);row.classList.toggle('on',playing||row===current);}
   function start(row,at){
     vids.forEach(function(o){o.pause();});
     if(current!==row){var prev=current;current=row;if(prev){setIcon(prev,false);prev.classList.remove('on');draw(prev);}song.src=row.dataset.src;}
@@ -956,7 +954,7 @@ dialog button{position:fixed;top:14px;right:14px;font:600 15px var(--body);backg
   song.addEventListener('play',function(){if(current)setIcon(current,true);});
   song.addEventListener('pause',function(){if(current)setIcon(current,false);});
   song.addEventListener('timeupdate',function(){if(current)draw(current);});
-  song.addEventListener('ended',function(){var i=rows.indexOf(current);if(i>-1&&i<rows.length-1)start(rows[i+1]);});
+  song.addEventListener('ended',function(){var i=rows.indexOf(current);if(current && current.closest('#music') && i>-1 && i<rows.length-1)start(rows[i+1]);});
   vids.forEach(function(v){v.addEventListener('play',function(){song.pause();});});
   window.addEventListener('resize',function(){rows.forEach(draw);});
 
@@ -1012,10 +1010,49 @@ dialog button{position:fixed;top:14px;right:14px;font:600 15px var(--body);backg
     else{running=true;requestAnimationFrame(tick);}
   }
 
-  // showreel
-  var rv=document.getElementById('reelVideo'), rp=document.getElementById('reelPlay');
-  if(rv&&rp){rp.addEventListener('click',function(){rp.hidden=true;vids.forEach(function(o){if(o!==rv)o.pause();});if(song)song.pause();var p=rv.play();if(p&&p.catch)p.catch(function(){rp.hidden=false;});});
-    rv.addEventListener('play',function(){rp.hidden=true;});}
+  // Assemble exact MP4 bytes on demand. Keep the two players independent.
+  let playbackRequest=0;
+  function attachPlayer(video,button,base,sizes,link){
+    const label=button.querySelector('small'), original=label.textContent;
+    let pending;
+    async function load(){
+      let count=0;
+      const buffers=new Array(sizes.length);
+      let next=0;
+      async function worker(){
+        while(next<sizes.length){
+          const i=next++;
+          const res=await fetch('media/'+base+'-'+String(i).padStart(2,'0'));
+          if(!res.ok)throw Error('Network error');
+          const part=await res.arrayBuffer();
+          if(part.byteLength!==sizes[i])throw Error('Incomplete video');
+          buffers[i]=part;
+          label.textContent='Loading '+Math.round(++count*100/sizes.length)+'%';
+        }
+      }
+      await Promise.all([worker(),worker(),worker()]);
+      video.src=URL.createObjectURL(new Blob(buffers,{type:'video/mp4'}));
+      label.textContent=original;
+    }
+    async function start(){
+      const ticket=++playbackRequest;
+      vids.forEach(o=>{if(o!==video)o.pause()});
+      song.pause();
+      if(!video.src){
+        label.textContent='Loading…';
+        try{await (pending ||= load())}
+        catch(e){pending=null;label.textContent='Could not load. Tap to retry.';return}
+      }
+      if(ticket!==playbackRequest)return;
+      try{await video.play()}catch(e){label.textContent='Tap to play';button.hidden=false}
+    }
+    button.addEventListener('click',start);
+    if(link)link.addEventListener('click',start);
+    video.addEventListener('play',()=>{button.hidden=true});
+  }
+  document.addEventListener('play',()=>{playbackRequest++},true);
+  attachPlayer(document.getElementById('reelVideo'),document.getElementById('reelPlay'),'reel-2026',[3000000,3000000,3000000,3000000,1619725]);
+  attachPlayer(document.getElementById('eyes-player'),document.getElementById('filmPlay'),'eyes-film',[...Array(8).fill(3000000),945452],document.querySelector('a[href="#eyes-player"]'));
 })();
 </script>
 
