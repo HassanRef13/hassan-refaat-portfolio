@@ -344,6 +344,11 @@ dialog button{position:fixed;top:14px;right:14px;font:600 15px var(--body);backg
 #eyes{scroll-margin-top:32px;border-top:1px solid var(--umber-3);padding-top:36px}
 #eyes .intro{display:grid;grid-template-columns:1.45fr 1fr;align-items:center;gap:6%}
 #eyes .eyebrow,#eyes time{color:var(--gold);text-transform:uppercase;letter-spacing:.15em;font:600 12px/1.5 var(--body)}
+#eyes .latestline{display:flex;align-items:center;gap:16px;line-height:1.25}
+#eyes .latestline strong{display:flex;align-items:center;gap:12px;font:600 13px var(--body);letter-spacing:.15em;color:#e4ba75;text-transform:uppercase}
+#eyes .latestline strong:after{content:"";display:inline-block;width:clamp(28px,4vw,64px);height:1px;background:#aa824c}
+#eyes .latestline span{color:#c0b49e;font-size:14px}
+@media(max-width:460px){#eyes .latestline{gap:10px}#eyes .latestline strong{font-size:11px;gap:10px}#eyes .latestline span{font-size:12px}}
 #eyes h3{font-size:clamp(66px,8vw,114px);line-height:.93;margin:22px 0 12px;letter-spacing:-.015em}
 #eyes .native{font:500 clamp(25px,2.7vw,38px)/1.6 var(--arabic);text-align:left;color:var(--gold)}
 #eyes .logline{font-size:clamp(17px,1.48vw,21px);line-height:1.54;max-width:51ch;margin:20px 0 24px}
@@ -450,7 +455,7 @@ dialog button{position:fixed;top:14px;right:14px;font:600 15px var(--body);backg
     
 <article id="eyes" class="project">
 <div class="intro"><div class="introcopy">
-<div class="eyebrow">Animated short &nbsp; / &nbsp; Egypt &nbsp; / &nbsp; 2026</div>
+<div class="latestline"><strong>Latest film</strong><span>Animated short &nbsp;·&nbsp; 2026</span></div>
 <h3>In the Eyes<br>of Others</h3>
 <div class="native" dir="rtl" lang="ar">في عيون الآخرين</div>
 <p class="logline">Every morning, Adam joins the same crowd on the way to a job that leaves him counting the hours. Then a passing remark about one of his sketches reminds him how much he loves to draw. He decides to quit his job and make a living from his art.</p>
